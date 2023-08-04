@@ -1,6 +1,6 @@
-# Feature 1: tankDrive
+# Feature: tankDrive
 
-## Method:`arcadeDrive(double throttle, double rotate)`
+## Method: `arcadeDrive(double throttle, double rotate)`
 
 ### BVA Step 1: describe the input and output
 
