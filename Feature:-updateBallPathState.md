@@ -1,6 +1,6 @@
 # Feature: updateBallPathState
 
-## Method:`updateBallPathState(BallPathState currentState, int numberOfBalls)`
+## Method: `updateBallPathState(BallPathState currentState, int numberOfBalls)`
 
 ### BVA Step 1: describe the input and output
 
