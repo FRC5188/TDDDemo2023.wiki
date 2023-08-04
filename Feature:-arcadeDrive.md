@@ -1,4 +1,4 @@
-# Feature: tankDrive
+# Feature: arcadeDrive
 
 ## Method: `arcadeDrive(double throttle, double rotate)`
 
